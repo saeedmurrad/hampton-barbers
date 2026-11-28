@@ -1,0 +1,1 @@
+import{i as e}from"./shops.ozIxy7Pn.js";e();
